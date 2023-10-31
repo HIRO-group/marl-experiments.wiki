@@ -1,5 +1,7 @@
 
-# 10-31-2023 Weekly Tag Up
+## Attendees
+* Chi-Hui
+* Joe
 
 ## Updates
 * New experiments to run:
