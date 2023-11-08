@@ -9,6 +9,7 @@
   * Run 4-agents experiments (no copy)
   * Run 9-agent experiments (no copy)
   * Run 16-agent experiments (no copy)
+  * NOTE: in order to run the 9 and 16 agent experiments, new baseline policies must be generated (the queue and threshold policies)
 * Chi-Hui to give Joe access to lab's desktop
 * AAMAS response should come near start of December
 * Experiment enhancements
