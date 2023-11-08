@@ -16,6 +16,7 @@
   * Experiments (from last week) are the other thing to be preparing
   * Set up meeting with Joewie to discuss how to best prepare for review feedback
 
+# Online Rollouts During Training
 ![image](https://github.com/HIRO-group/marl-experiments/assets/30246422/309a4571-a9ce-4fc2-8e73-308b473d9543)
 ![image](https://github.com/HIRO-group/marl-experiments/assets/30246422/6d8a05c6-954c-475c-97d7-a66f947d5660)
 
