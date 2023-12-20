@@ -51,6 +51,5 @@
 
 - Fix the 9-agent and 16-agentSUMO experiments
   - Parameter Sharing: Enhance the correlation between agents
-  - Use the mean lambda to modify the policy
   - Use the gradient of value instead of value itself to fine-tune the lambda 
 
