@@ -1,4 +1,6 @@
 # Attendees
+- Chi hui
+- Joe 
 
 # Updates
 - Latest 9-agent training experiment results
@@ -44,5 +46,6 @@
     - Lanes with different widths
   - Change target reward to be pressure instead of queue length
 
-
+# For Next Time
+- Think of details about how we could apply RL to the multi-agent spacecraft problem
 
