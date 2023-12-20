@@ -48,15 +48,15 @@
 
 # For Next Time
 - Think of details about how we could apply RL to the multi-agent spacecraft problem
-
+  - Try to come up with formal problem definition and a method we could use to develop a baseline
 - Fix the 9-agent and 16-agentSUMO experiments
   - Parameter Sharing: Enhance the correlation between agents
   - Use the gradient of value instead of value itself to fine-tune the lambda 
-
-- Understand Aerospace Simulation EASIL
+- Understand Aerospace Simulation BASILISK
   - https://hanspeterschaub.info/PapersPrivate/Herrmann2023b.pdf
   - https://ntrs.nasa.gov/citations/20230012548
   - https://github.com/AVSLab/basilisk 
-
 - Take a look on baselines 
   - CTDE methods, such as QMIX
+- IJCAI or AAAI would be good target conference
+
