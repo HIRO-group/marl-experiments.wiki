@@ -53,3 +53,10 @@
   - Parameter Sharing: Enhance the correlation between agents
   - Use the gradient of value instead of value itself to fine-tune the lambda 
 
+- Understand Aerospace Simulation EASIL
+  - https://hanspeterschaub.info/PapersPrivate/Herrmann2023b.pdf
+  - https://ntrs.nasa.gov/citations/20230012548
+  - https://github.com/AVSLab/basilisk 
+
+- Take a look on baselines 
+  - CTDE methods, such as QMIX
