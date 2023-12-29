@@ -1,2 +1,1 @@
-# Overview
 Notes and documentation regarding experiments performed for traffic signal control. This work was performed in preparation for a paper submission to the AAMAS 2024 conference. The paper was ultimately rejected.
