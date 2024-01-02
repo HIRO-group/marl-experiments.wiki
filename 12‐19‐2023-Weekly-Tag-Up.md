@@ -49,7 +49,7 @@
 # For Next Time
 - Think of details about how we could apply RL to the multi-agent spacecraft problem
   - Try to come up with formal problem definition and a method we could use to develop a baseline
-- Fix the 9-agent and 16-agentSUMO experiments
+- Fix the 9-agent and 16-agent SUMO experiments
   - Parameter Sharing: Enhance the correlation between agents
   - Use the gradient of value instead of value itself to fine-tune the lambda 
 - Understand Aerospace Simulation BASILISK
