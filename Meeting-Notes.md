@@ -4,3 +4,4 @@
 * [11-21-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/11%E2%80%9021%E2%80%902023-Weekly-Tag-Up)
 * [12-19-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/12%E2%80%9019%E2%80%902023-Weekly-Tag-Up)
 * [01-09-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9009%E2%80%902024-Weekly-Tag-Up)
+* [01-23-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9023%E2%80%902024-Weekly-Tag-Up)
