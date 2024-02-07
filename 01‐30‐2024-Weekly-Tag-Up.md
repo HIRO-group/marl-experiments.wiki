@@ -1,6 +1,6 @@
 # Attendees
 - Joe
-- Chihui
+- Chi-Hui
 
 # Agenda
 - Discuss latest experiment results
