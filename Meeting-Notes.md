@@ -8,3 +8,4 @@
 * [01-25-2024 Constraint Ratio Discussion](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9025%E2%80%902024-Constraint-Ratio-Discussion)
 * [01-30-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9030%E2%80%902024-Weekly-Tag-Up)
 * [02-06-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9006%E2%80%902024-Weekly-Tag-Up)
+* [02-12-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9013%E2%80%902024-Weekly-Tag-Up)
