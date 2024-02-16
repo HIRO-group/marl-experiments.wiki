@@ -9,3 +9,4 @@
 * [01-30-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9030%E2%80%902024-Weekly-Tag-Up)
 * [02-06-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9006%E2%80%902024-Weekly-Tag-Up)
 * [02-12-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9013%E2%80%902024-Weekly-Tag-Up)
+* [02-16-2024 Constraint Setting with New Single Objective Models](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9016%E2%80%902024-Constraint-Setting-with-New-Single-Objective-Models)
