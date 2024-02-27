@@ -12,3 +12,4 @@
 * [02-16-2024 Constraint Setting with New Single Objective Models](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9016%E2%80%902024-Constraint-Setting-with-New-Single-Objective-Models)
 * [02‐21‐2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9021%E2%80%902024-Weekly-Tag-Up)
 * [02‐23‐2024 Rate Based Lambda Learning Discussion](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9023%E2%80%902024-Rate-Based-Lambda-Learning-Discussion)
+* [02-27-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9027%E2%80%902024-Weekly-Tag-Up)
