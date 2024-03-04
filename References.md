@@ -1,0 +1,12 @@
+|   **Number**  | **Reference** | **Description** |
+|---------------|---------------|-----------------|
+|      1.       | [Batch Policy Learning Under Constraints](https://arxiv.org/abs/1903.08738) | One of the main papers that influenced our work on batch offline policy learning |
+|      2.       | [IPO: Interior-point Policy Optimization under Constraints](https://arxiv.org/abs/1910.09615)               | Another constrained policy optimization algorithm, they use a "logarithmic barrier function" which may be something we want to implement for our constraints               |
+|      3.       | [Constrained Policy Optimization](https://arxiv.org/abs/1705.10528) | Formulates problem as "Constrained MDP" (CMDP) and solves using "trust region optimization" |
+|      4.       | [Learning Phase Competition for Traffic Signal Control](https://arxiv.org/abs/1905.04722) | This is the "FRAP" paper, focused on a reward definition such that instead of considering individual traffic movements, an agent should focus on relative relation between traffic movements  |
+|      5.       | [Off-policy Learning for Multiple Loggers](https://arxiv.org/abs/1907.09652) | Looks at how to learn a policy using the logs (i.e. experiences) from many other policies, applied to the context of recommender systems |
+|      6.       |               |                 |
+|      7.       |               |                 |
+|      8.       |               |                 |
+|      9.       |               |                 |
+|      10.      |               |                 |
