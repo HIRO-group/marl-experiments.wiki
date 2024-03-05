@@ -13,3 +13,4 @@
 * [02‐21‐2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9021%E2%80%902024-Weekly-Tag-Up)
 * [02‐23‐2024 Rate Based Lambda Learning Discussion](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9023%E2%80%902024-Rate-Based-Lambda-Learning-Discussion)
 * [02-27-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9027%E2%80%902024-Weekly-Tag-Up)
+* [03-05-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/03%E2%80%9005%E2%80%902024-Weekly-Tag-Up)
