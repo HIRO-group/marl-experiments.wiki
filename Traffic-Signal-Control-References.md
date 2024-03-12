@@ -6,7 +6,7 @@
 |      4.       | [Learning Phase Competition for Traffic Signal Control](https://arxiv.org/abs/1905.04722) | This is the "FRAP" paper, focused on a reward definition such that instead of considering individual traffic movements, an agent should focus on relative relation between traffic movements  |
 |      5.       | [Off-policy Learning for Multiple Loggers](https://arxiv.org/abs/1907.09652) | Looks at how to learn a policy using the logs (i.e. experiences) from many other policies, applied to the context of recommender systems |
 |      6.       | [Multi-Objective Multi-Agent Decision Making: A Utility-based Analysis and Survey](https://arxiv.org/pdf/1909.02964.pdf) |                 |
-|      7.       | [MO-MIX: Multi-Objective Multi-Agent Cooperative Decision-Making with Deep Reinforcement Learning](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10145811) | Novel algorithm for solving multi-agent multi-objective RL problems based on the CTDE framework (note that the current batch policy learning algorithm is more a solution of "constrained RL" rather than "multi-objective RL" problems         |
+|      7.       | [MO-MIX: Multi-Objective Multi-Agent Cooperative Decision-Making with Deep Reinforcement Learning](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10145811) | Novel algorithm for solving multi-agent multi-objective RL problems based on the CTDE framework (**NOTE:** the current batch policy learning algorithm is more a solution of "constrained RL" rather than "multi-objective RL" problems) |
 |      8.       |               |                 |
 |      9.       |               |                 |
 |      10.      |               |                 |
