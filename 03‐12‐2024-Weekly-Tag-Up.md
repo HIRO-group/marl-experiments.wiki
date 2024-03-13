@@ -20,8 +20,12 @@
   - To do this, we need to compare against a baseline and include another environment (or two)
     - Joe will look into new environments (probably PettingZoo)
     - Baseline could be "Regularized LSPI"
-- We also need to show how our algorithm does when approximating the true constraint
+  - We also need to show how our algorithm does when approximating the true constraint
     - Refer to C_hat(pi) in original Batch Policy Learning Under Constraints paper
     - True value will be determined from online rollouts
+    - Also want to show that parameter sharing helps the approximation
+- Need to read more papers
+  - Constrained RL
+  - Parameter sharing
 - Joe traveling next week, no meeting
   -  May meet at end of next week/weekend
