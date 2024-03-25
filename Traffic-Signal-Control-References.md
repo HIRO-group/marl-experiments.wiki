@@ -9,7 +9,7 @@
 |      7.       | [MO-MIX: Multi-Objective Multi-Agent Cooperative Decision-Making with Deep Reinforcement Learning](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10145811) | Novel algorithm for solving multi-agent multi-objective RL problems based on the CTDE framework (**NOTE:** the current batch policy learning algorithm is more a solution of "constrained RL" rather than "multi-objective RL" problems) |
 |      8.       | [Multi-Agent Constrained Policy Optimization](https://arxiv.org/pdf/2110.02793.pdf) |                 |
 |      9.       | [Multi-Objective Multi-Agent Decision Making: A Utility-based Analysis and Survey](https://arxiv.org/pdf/1909.02964.pdf) |                 |
-|      10.      | [Actor-Critic Algorithms for Constrained Multi-agent Reinforcement Learning](https://arxiv.org/pdf/1905.02907.pdf) |                 |
+|      10.      | [Actor-Critic Algorithms for Constrained Multi-agent Reinforcement Learning](https://arxiv.org/pdf/1905.02907.pdf) |  Presents 3 versions (centralized, independent, and CTDE) of a meta actor-critic paradigm for constrained multi-agent RL, inner actor-critic performs normal MARL while outer actor-critic learns penalty functions |
 |      11.      |               |                 |
 |      12.      |               |                 |
 |      13.      |               |                 |
