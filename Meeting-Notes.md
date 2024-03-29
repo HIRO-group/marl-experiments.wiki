@@ -1,18 +1,25 @@
-* [10‐31‐2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/10%E2%80%9031%E2%80%902023-Weekly-Tag-Up)
-* [11-07-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/11%E2%80%9007%E2%80%902023-Weekly-Tag-Up)
-* [11-14-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/11%E2%80%9014%E2%80%902023-Weekly-Tag-Up)
-* [11-21-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/11%E2%80%9021%E2%80%902023-Weekly-Tag-Up)
-* [12-19-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/12%E2%80%9019%E2%80%902023-Weekly-Tag-Up)
-* [01-09-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9009%E2%80%902024-Weekly-Tag-Up)
-* [01-23-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9023%E2%80%902024-Weekly-Tag-Up)
-* [01-25-2024 Constraint Ratio Discussion](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9025%E2%80%902024-Constraint-Ratio-Discussion)
-* [01-30-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9030%E2%80%902024-Weekly-Tag-Up)
-* [02-06-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9006%E2%80%902024-Weekly-Tag-Up)
-* [02-12-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9013%E2%80%902024-Weekly-Tag-Up)
-* [02-16-2024 Constraint Setting with New Single Objective Models](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9016%E2%80%902024-Constraint-Setting-with-New-Single-Objective-Models)
-* [02‐21‐2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9021%E2%80%902024-Weekly-Tag-Up)
-* [02‐23‐2024 Rate Based Lambda Learning Discussion](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9023%E2%80%902024-Rate-Based-Lambda-Learning-Discussion)
-* [02-27-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9027%E2%80%902024-Weekly-Tag-Up)
-* [03-05-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/03%E2%80%9005%E2%80%902024-Weekly-Tag-Up)
-* [03-12-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/03%E2%80%9012%E2%80%902024-Weekly-Tag-Up)
+# 2024
 * [03-29-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/03%E2%80%9029%E2%80%902024-Weekly-Tag-Up)
+* [03-12-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/03%E2%80%9012%E2%80%902024-Weekly-Tag-Up)
+* [03-05-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/03%E2%80%9005%E2%80%902024-Weekly-Tag-Up)
+* [02-27-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9027%E2%80%902024-Weekly-Tag-Up)
+* [02‐23‐2024 Rate Based Lambda Learning Discussion](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9023%E2%80%902024-Rate-Based-Lambda-Learning-Discussion)
+* [02‐21‐2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9021%E2%80%902024-Weekly-Tag-Up)
+* [02-16-2024 Constraint Setting with New Single Objective Models](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9016%E2%80%902024-Constraint-Setting-with-New-Single-Objective-Models)
+* [02-12-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9013%E2%80%902024-Weekly-Tag-Up)
+* [02-06-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/02%E2%80%9006%E2%80%902024-Weekly-Tag-Up)
+* [01-30-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9030%E2%80%902024-Weekly-Tag-Up)
+* [01-25-2024 Constraint Ratio Discussion](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9025%E2%80%902024-Constraint-Ratio-Discussion)
+* [01-23-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9023%E2%80%902024-Weekly-Tag-Up)
+* [01-09-2024 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/01%E2%80%9009%E2%80%902024-Weekly-Tag-Up)
+
+# 2023
+* [12-19-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/12%E2%80%9019%E2%80%902023-Weekly-Tag-Up)
+* [11-21-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/11%E2%80%9021%E2%80%902023-Weekly-Tag-Up)
+* [11-14-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/11%E2%80%9014%E2%80%902023-Weekly-Tag-Up)
+* [11-07-2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/11%E2%80%9007%E2%80%902023-Weekly-Tag-Up)
+* [10‐31‐2023 Weekly Tag Up](https://github.com/HIRO-group/marl-experiments/wiki/10%E2%80%9031%E2%80%902023-Weekly-Tag-Up)
+
+
+
+
