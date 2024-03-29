@@ -12,7 +12,6 @@
 - Reran batch offline learning experiment with "queue" policy and "threshold 1.0/13.89" policy 
   - See **Experiment 21.1**
 
-# Updates
-- 
-
 # Next Steps
+- Take out square root part of reward definition and regenerate table from experiment 20
+  - We need the queue policy to perform much worse than the excess speed policy
