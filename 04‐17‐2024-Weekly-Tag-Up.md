@@ -22,4 +22,20 @@
   - Understanding here is that the single objective model performs poorly in a traffic setting (it produces gridlock) but may still be useable in a batch setting
     - To confirm this, we need to look at the mean policy actually executing in the SUMO environment after 10 rounds of training
 
-
+# Next Steps
+- Review FQE
+  - Seems like the value functions G is producing the same value regardless of the action selected by the policy
+  - All policies are very similar when comparing offline returns for G1 and G2
+  - When we do offline rollouts with 100% of dataset, it should be same return as online rollout
+  - Take NoCo out (so just use raw dataset, without any constraint applied)
+    - Take out random actions (only actions from queue or speed overage policies)
+    - Run lines 4-7 with dataset policies
+      - Not learning a policy, just use the dataset policies
+      - Learn G1 first using speed overage then using queue (so learn two different G1 functions)
+      - Learn G2 first using speed overage then using queue (so learn two different G2 functions)
+      - Get 4 different R_G_1 values
+      - Get 4 different R_G_2 values
+      - Get online G1 return from queue policy and speed overage policy
+      - Get online G2 return from queue policy and speed overage policy
+      - Just generating single values here (not a whole plot because we're not doing it for multiple rounds)
+- Meet next Friday (Joe traveling during week)
