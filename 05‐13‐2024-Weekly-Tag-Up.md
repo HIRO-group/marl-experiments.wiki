@@ -32,5 +32,20 @@
   argmax_q_vals = tensor([0, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
   ```
   - Does this indicate that we should be training the single objective policies for longer?
+  - This may not have any impact on the offline/online rollout comparison?
+    - Online rollouts use reward function summed over entire episode (this is provided by the env)
+      - This is not discounted (UNCLEAR IF IT SHOULD BE)
+    - Offline rollouts use the Q function to estimate the return
 
 # Next Steps
+- Updating Q network only for the action that was used to select the target value
+  - Typically updates are performed for the entire network but this causes values to be very similar between each action
+  - Updating just for the selected action would make the optimal actions more obvious
+  - This change in update would just be for the critic
+- Re-train single objective policies
+- Make sure true value functions are using DISCOUNT FACTOR
+- Re-run ablation study using off-policy true value functions (and homogenous datasets again)
+- Add in On-policy version of the "true" value function and then re-run ablation study
+- At this point we are trying to figure out why our offline rollouts are so different from our online rollouts
+  - They probably will never be identical but they should be closer!
+  - We may need to investigate different RL algorithms (ways to replace FQE or OfflineRollout)
