@@ -17,4 +17,11 @@
 
 
 # Next Steps
+- The behavior should match between online and offline rollouts
+  - Bad result from offline rollout should produce bad result in online rollout
+  - Values don't necessarily need to match
+    - The offline rollouts use value function so they account for discount factor
+    - Online rollouts just accumulate (undiscounted) reward
+
+
 
